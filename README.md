@@ -1,1 +1,10 @@
-# ELEVATE-SDE-Task-2-
+# CredVault
+Certificate Issuing & Verification Platform (frontend with dummy data).
+
+## Run
+`npm install` then `npm run dev`
+
+Admin login: admin / admin. Sample IDs: APP-0002, CERT-0001.
+
+## Screenshots
+Add screenshots of: Home, Request, Track, Verify, Admin Login, Applications, Certificates.
