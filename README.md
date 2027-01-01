@@ -7,4 +7,10 @@ Certificate Issuing & Verification Platform (frontend with dummy data).
 Admin login: admin / admin. Sample IDs: APP-0002, CERT-0001.
 
 ## Screenshots
-Add screenshots of: Home, Request, Track, Verify, Admin Login, Applications, Certificates.
+ ![Home](home.png)
+![Request](request.png)
+![Track](track.png)
+![Verify](verify.png)
+![Admin Login](login.png)
+![Applications](applications.png)
+![Certificates](certificates.png)
